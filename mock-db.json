@@ -1,0 +1,150 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "name": "Salle Intérieure"
+    },
+    {
+      "id": "2",
+      "name": "Terrasse"
+    }
+  ],
+  "tables": [
+    {
+      "id": "t1",
+      "roomId": "1",
+      "name": "Table 1",
+      "x": 50,
+      "y": 50,
+      "status": "occupied",
+      "guests": 2,
+      "paid": false
+    },
+    {
+      "id": "t2",
+      "roomId": "1",
+      "name": "Table 2",
+      "x": 200,
+      "y": 50,
+      "status": "free",
+      "guests": 0,
+      "paid": false
+    },
+    {
+      "id": "t3",
+      "roomId": "1",
+      "name": "Table 3",
+      "x": 301.20001220703125,
+      "y": 204,
+      "status": "needs_attention",
+      "guests": 4,
+      "paid": true
+    },
+    {
+      "id": "t4",
+      "roomId": "2",
+      "name": "T1",
+      "x": 100,
+      "y": 100,
+      "status": "free",
+      "guests": 0,
+      "paid": false
+    },
+    {
+      "id": "t5",
+      "roomId": "2",
+      "name": "T2",
+      "x": 300,
+      "y": 150,
+      "status": "occupied",
+      "guests": 3,
+      "paid": false
+    }
+  ],
+  "menu": [
+    {
+      "id": 101,
+      "category": "Menus",
+      "name": "Menu Découverte",
+      "desc": "Entrée + Plat + Dessert au choix",
+      "price": 35,
+      "allergens": [],
+      "image": "/images/menu/millefeuille.png",
+      "allowNote": true
+    },
+    {
+      "id": 1,
+      "category": "Entrées",
+      "name": "Saumon Gravlax",
+      "desc": "Aneth, baies roses, blinis maison",
+      "price": 24,
+      "allergens": [
+        "🐟 Poisson",
+        "🌾 Gluten"
+      ],
+      "image": "/images/menu/saumon.png",
+      "allowNote": true
+    },
+    {
+      "id": 2,
+      "category": "Plats",
+      "name": "Filet de Bœuf",
+      "desc": "Pommes grenailles, jus corsé",
+      "price": 42,
+      "allergens": [],
+      "image": "/images/menu/filet.png",
+      "cooking": true,
+      "allowNote": true
+    },
+    {
+      "id": 3,
+      "category": "Desserts",
+      "name": "Millefeuille",
+      "desc": "Vanille de Madagascar",
+      "price": 14,
+      "allergens": [
+        "🥚 Œuf",
+        "🥛 Lait",
+        "🌾 Gluten"
+      ],
+      "image": "/images/menu/millefeuille.png",
+      "allowNote": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "CMD-1601",
+      "tableId": "1",
+      "items": [
+        {
+          "baseId": 1,
+          "name": "Saumon Gravlax",
+          "price": 24,
+          "id": "1-none-none",
+          "quantity": 1
+        }
+      ],
+      "total": 26.4,
+      "status": "preparing",
+      "paymentMethod": "card",
+      "time": "13:01"
+    },
+    {
+      "id": "CMD-8094",
+      "tableId": "T1",
+      "items": [
+        {
+          "baseId": 1,
+          "name": "Saumon Gravlax",
+          "price": 24,
+          "id": "1-none-none",
+          "quantity": 1
+        }
+      ],
+      "total": 26.4,
+      "status": "new",
+      "paymentMethod": "card",
+      "time": "13:06"
+    }
+  ]
+}

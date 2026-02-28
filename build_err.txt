@@ -1,0 +1,20 @@
+
+> restaurant-qr-order@0.1.0 build
+> next build
+
+   ▲ Next.js 15.1.7
+
+   Creating an optimized production build ...
+\nFailed to compile.
+
+./src/app/admin/page.tsx
+Error: Failed to read source code from C:\Users\thoma\.gemini\antigravity\scratch\restaurant-qr-order\src\app\admin\page.tsx
+
+Caused by:
+    stream did not contain valid UTF-8
+
+Import trace for requested module:
+./src/app/admin/page.tsx
+
+
+> Build failed because of webpack errors

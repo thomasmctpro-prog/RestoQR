@@ -1,0 +1,193 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#9ca3b0",
+                        "accent-gold": "#C5A059",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#121212",
+                        "card-dark": "#1C1C1E",
+                        "border-dark": "#2C2C2E",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-border-dark px-4 py-4">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">arrow_back_ios</span>
+<h1 class="text-xl font-semibold tracking-tight">L'Étoile</h1>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500">search</span>
+<span class="material-symbols-outlined text-slate-500">notifications</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4">
+<nav class="text-[11px] uppercase tracking-widest text-primary font-medium">
+                Dashboard <span class="mx-1 opacity-50">/</span> <span class="text-slate-100">Gestion du Menu</span>
+</nav>
+<button class="bg-primary text-background-dark px-4 py-1.5 rounded-full text-xs font-bold flex items-center gap-1 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[16px]">add</span>
+                NOUVEAU PLAT
+            </button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-4 pb-24">
+<!-- Section: Entrées -->
+<section class="mt-8">
+<h2 class="text-[10px] uppercase tracking-[0.2em] text-primary mb-4 font-bold">Entrées</h2>
+<div class="space-y-1">
+<!-- Dish Row 1: Active -->
+<div class="flex items-center justify-between p-4 bg-card-dark rounded-xl border border-border-dark mb-3">
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<h3 class="font-medium text-[15px]">Carpaccio de Saint-Jacques</h3>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-[12px] text-slate-500" title="Allergène">info</span>
+</div>
+</div>
+<p class="text-accent-gold font-semibold text-sm mt-0.5">24.00€</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end mr-2">
+<span class="text-[10px] text-primary uppercase mb-1">En Stock</span>
+<div class="w-8 h-4 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-3 h-3 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="flex gap-3 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</div>
+</div>
+</div>
+<!-- Dish Row 2: Out of Stock (Dimmed) -->
+<div class="flex items-center justify-between p-4 bg-card-dark/40 rounded-xl border border-border-dark/50 mb-3 opacity-50">
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<h3 class="font-medium text-[15px]">Saumon Gravlax à l'Aneth</h3>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-[12px] text-slate-500">set_meal</span>
+</div>
+</div>
+<p class="text-accent-gold font-semibold text-sm mt-0.5">21.00€</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end mr-2">
+<span class="text-[10px] text-primary uppercase mb-1">Épuisé</span>
+<div class="w-8 h-4 bg-slate-700 rounded-full relative">
+<div class="absolute left-0.5 top-0.5 w-3 h-3 bg-slate-400 rounded-full"></div>
+</div>
+</div>
+<div class="flex gap-3 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Plats -->
+<section class="mt-8">
+<h2 class="text-[10px] uppercase tracking-[0.2em] text-primary mb-4 font-bold">Plats Principaux</h2>
+<div class="space-y-1">
+<!-- Dish Row 3 -->
+<div class="flex items-center justify-between p-4 bg-card-dark rounded-xl border border-border-dark mb-3">
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<h3 class="font-medium text-[15px]">Filet de Bœuf Rossini</h3>
+<span class="material-symbols-outlined text-[12px] text-slate-500">eco</span>
+</div>
+<p class="text-accent-gold font-semibold text-sm mt-0.5">48.00€</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end mr-2">
+<span class="text-[10px] text-primary uppercase mb-1">En Stock</span>
+<div class="w-8 h-4 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-3 h-3 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="flex gap-3 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</div>
+</div>
+</div>
+<!-- Dish Row 4 -->
+<div class="flex items-center justify-between p-4 bg-card-dark rounded-xl border border-border-dark mb-3">
+<div class="flex-1">
+<div class="flex items-center gap-2">
+<h3 class="font-medium text-[15px]">Turbot Grillé, Sauce Hollandaise</h3>
+</div>
+<p class="text-accent-gold font-semibold text-sm mt-0.5">42.00€</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex flex-col items-end mr-2">
+<span class="text-[10px] text-primary uppercase mb-1">En Stock</span>
+<div class="w-8 h-4 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-3 h-3 bg-white rounded-full"></div>
+</div>
+</div>
+<div class="flex gap-3 text-slate-400">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-card-dark border-t border-border-dark px-6 pt-3 pb-8 flex justify-between items-center z-30">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="text-[10px] font-medium">Menu</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-[10px] font-medium">Commandes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="text-[10px] font-medium">Stats</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</nav>
+<!-- iOS Indicator (Visual only) -->
+<div class="fixed bottom-1 left-1/2 -translate-x-1/2 w-32 h-1 bg-slate-700 rounded-full z-40"></div>
+</body></html>

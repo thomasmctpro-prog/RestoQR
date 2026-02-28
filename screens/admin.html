@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>L'Étoile Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d4af35",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#201d12",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .floor-grid {
+            background-image: radial-gradient(circle, #3a3526 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .pulse-gold {
+            box-shadow: 0 0 0 0 rgba(212, 175, 53, 0.7);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(212, 175, 53, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(212, 175, 53, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(212, 175, 53, 0); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-primary/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">restaurant</span>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">L'Étoile</h2>
+</div>
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 px-3 py-1 rounded-full border border-primary/20">
+<p class="text-primary text-xs font-bold leading-normal tracking-wider uppercase">Manager</p>
+</div>
+<span class="material-symbols-outlined text-primary/60">notifications</span>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="bg-background-light dark:bg-background-dark">
+<div class="flex border-b border-primary/10 px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-slate-900 dark:text-slate-100 pb-3 pt-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-wide">Floor Plan</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-primary/60 pb-3 pt-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-wide">Live Orders</p>
+</a>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Floor Plan Section -->
+<section class="p-4">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest">Main Dining Room</h3>
+<div class="flex gap-2 text-[10px] font-medium text-slate-500 uppercase tracking-tighter">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full border border-primary/40"></span> Free</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-100"></span> Occupied</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary"></span> Alert</span>
+</div>
+</div>
+<div class="relative w-full aspect-[4/3] floor-grid rounded-xl border border-primary/10 p-6 flex flex-wrap gap-6 justify-center content-center bg-primary/5">
+<!-- Tables Layout -->
+<!-- Table 1: Occupied -->
+<div class="w-16 h-16 rounded-lg bg-slate-100 flex flex-col items-center justify-center border border-slate-300 shadow-lg">
+<span class="text-background-dark text-xs font-bold">T1</span>
+<span class="text-background-dark/60 text-[8px]">2p</span>
+</div>
+<!-- Table 2: Alert -->
+<div class="w-16 h-16 rounded-full bg-primary flex flex-col items-center justify-center border border-white pulse-gold">
+<span class="material-symbols-outlined text-white text-lg">notifications_active</span>
+<span class="text-white text-[10px] font-bold">T2</span>
+</div>
+<!-- Table 3: Free -->
+<div class="w-16 h-16 rounded-lg border-2 border-dashed border-primary/30 flex flex-col items-center justify-center">
+<span class="text-primary/40 text-xs font-bold">T3</span>
+<span class="text-primary/30 text-[8px]">4p</span>
+</div>
+<!-- Table 4: Occupied -->
+<div class="w-24 h-16 rounded-xl bg-slate-100 flex flex-col items-center justify-center border border-slate-300 shadow-lg">
+<span class="text-background-dark text-xs font-bold">T4</span>
+<span class="text-background-dark/60 text-[8px]">6p</span>
+</div>
+<!-- Table 5: Free -->
+<div class="w-16 h-16 rounded-full border-2 border-dashed border-primary/30 flex flex-col items-center justify-center">
+<span class="text-primary/40 text-xs font-bold">T5</span>
+</div>
+<!-- Table 6: Alert -->
+<div class="w-16 h-16 rounded-lg bg-primary flex flex-col items-center justify-center border border-white pulse-gold">
+<span class="material-symbols-outlined text-white text-lg">water_drop</span>
+<span class="text-white text-[10px] font-bold">T6</span>
+</div>
+</div>
+</section>
+<!-- Live Order Stream Section -->
+<section class="mt-2">
+<div class="px-4 py-2 border-b border-primary/10 bg-primary/5">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest">Live Order Stream</h3>
+</div>
+<div class="p-4 space-y-4">
+<!-- Order Card 1 -->
+<div class="bg-background-light dark:bg-primary/5 rounded-xl border border-primary/20 overflow-hidden shadow-sm">
+<div class="p-4 border-b border-primary/10 flex justify-between items-center">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base">Table 4 — 2 Couverts</h4>
+<p class="text-xs text-primary/60 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 12 min elapsed
+                                </p>
+</div>
+<span class="bg-primary/20 text-primary px-2 py-1 rounded text-[10px] font-bold uppercase">Priority</span>
+</div>
+<div class="p-4 space-y-2">
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-600 dark:text-slate-300">1x Wagyu Tartare (Appetizer)</span>
+<span class="text-primary font-medium">Done</span>
+</div>
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="text-slate-900 dark:text-slate-100">2x Seared Scallops (Main)</span>
+<span class="text-primary">Cooking</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-400 dark:text-slate-500 italic">1x Pinot Noir Bottle</span>
+<span class="text-slate-400 dark:text-slate-500 italic">Pending</span>
+</div>
+</div>
+<div class="flex border-t border-primary/10">
+<button class="flex-1 py-3 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-primary/40 border-r border-primary/10">Preparing</button>
+<button class="flex-1 py-3 text-xs font-bold uppercase tracking-wider bg-primary text-background-dark">Serve Now</button>
+</div>
+</div>
+<!-- Order Card 2 -->
+<div class="bg-background-light dark:bg-primary/5 rounded-xl border border-primary/20 overflow-hidden shadow-sm opacity-80">
+<div class="p-4 border-b border-primary/10 flex justify-between items-center">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base">Table 2 — 4 Couverts</h4>
+<p class="text-xs text-primary/60 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 4 min elapsed
+                                </p>
+</div>
+<span class="text-slate-500 dark:text-primary/40 px-2 py-1 rounded text-[10px] font-bold uppercase">New</span>
+</div>
+<div class="p-4 space-y-2">
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-600 dark:text-slate-300">4x Chef's Tasting Menu</span>
+<span class="text-slate-400 dark:text-slate-500 italic">Prepped</span>
+</div>
+</div>
+<div class="flex border-t border-primary/10">
+<button class="flex-1 py-3 text-xs font-bold uppercase tracking-wider bg-primary/20 text-primary">Start Prep</button>
+<button class="flex-1 py-3 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-primary/40">Serve</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 flex gap-2 border-t border-primary/20 bg-background-light dark:bg-[#1a180f] px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined fill-[1]">grid_view</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wider uppercase">Floors</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wider uppercase">Orders</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">group</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wider uppercase">Staff</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary/40" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">settings</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wider uppercase">Admin</p>
+</a>
+</nav>
+</div>
+</body></html>

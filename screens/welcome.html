@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#18181B",
+                        "background-light": "#FAFAFA",
+                        "background-dark": "#121212",
+                        "soft-gray": "#71717A",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .bg-subtle-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(0,0,0,0.02) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-primary transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-between overflow-x-hidden p-6 bg-subtle-pattern">
+<!-- Background Ambient Image -->
+<div class="fixed inset-0 z-0 opacity-10 pointer-events-none">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-background-light"></div>
+<img alt="Blurred elegant high-end dining room interior" class="w-full h-full object-cover grayscale" data-alt="Blurred elegant high-end dining room interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4D0ZLNcHPLGjojKu9_dMFvivSJAuItIzSlkf1R-JN-k3HI6uQWOgV6uR39TpFNkxrV2vArJka7xAfWI1q1fof2XyAm8NxewPKpabbvEF_T7zZYv4BA0cxDxosz5b0lIrlU7AHxnUXYq1fDkxjj7D9gK-Nu207d__cMM1O-S93z4mPYR3_p7B5XmgUkZbclGpD-7B2kaLMvZYnbYRbS1XsWDPfhfJRgY_bzUlZQYKjo-fmgYixcLawiQCsSEE2AXJve25CqGDA2b8"/>
+</div>
+<!-- Header / Logo -->
+<header class="relative z-10 w-full flex justify-center pt-8 pb-4">
+<h1 class="font-serif text-3xl tracking-widest uppercase text-primary dark:text-slate-100">L'Étoile</h1>
+</header>
+<!-- Main Content Card -->
+<main class="relative z-10 w-full max-w-md my-auto">
+<div class="bg-white/90 dark:bg-primary/10 glass-effect rounded-xl p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-white/20">
+<div class="text-center mb-10">
+<h2 class="text-2xl font-semibold tracking-tight text-primary dark:text-slate-100 mb-2">Bienvenue à la table 4</h2>
+<p class="text-soft-gray dark:text-slate-400 text-sm leading-relaxed">Veuillez indiquer le nombre de couverts pour commencer.</p>
+</div>
+<!-- Counter Component -->
+<div class="flex items-center justify-between bg-background-light dark:bg-white/5 rounded-xl p-4 mb-8">
+<button class="size-12 flex items-center justify-center rounded-full bg-white dark:bg-primary shadow-sm hover:scale-95 transition-transform active:bg-gray-50 border border-gray-100 dark:border-white/10">
+<span class="material-symbols-outlined text-primary dark:text-slate-100">remove</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="text-4xl font-light tabular-nums text-primary dark:text-slate-100">2</span>
+<span class="text-[10px] uppercase tracking-widest text-soft-gray dark:text-slate-400 mt-1">Personnes</span>
+</div>
+<button class="size-12 flex items-center justify-center rounded-full bg-white dark:bg-primary shadow-sm hover:scale-95 transition-transform active:bg-gray-50 border border-gray-100 dark:border-white/10">
+<span class="material-symbols-outlined text-primary dark:text-slate-100">add</span>
+</button>
+</div>
+<!-- Language Toggle -->
+<div class="flex justify-center items-center gap-4 mb-8">
+<button class="text-xs font-bold tracking-widest text-primary border-b-2 border-primary pb-0.5">FR</button>
+<div class="w-px h-3 bg-gray-300"></div>
+<button class="text-xs font-medium tracking-widest text-soft-gray hover:text-primary transition-colors">EN</button>
+</div>
+<!-- Primary CTA -->
+<button class="w-full bg-primary text-white py-4 px-6 rounded-lg font-medium tracking-wide hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                    Découvrir le Menu
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Footer Info -->
+<footer class="relative z-10 w-full flex flex-col items-center pb-4 text-[10px] uppercase tracking-[0.2em] text-soft-gray/60">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-xs">qr_code_2</span>
+                Check-in via Table QR
+            </div>
+<p>© 2024 L'Étoile Gastronomie</p>
+</footer>
+</div>
+</body></html>
